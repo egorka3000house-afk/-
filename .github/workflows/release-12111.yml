@@ -32,9 +32,18 @@ jobs:
                   if isinstance(mid,str): groups[mid].append(p)
               except (KeyError,ValueError,zipfile.BadZipFile):
                   print('Skipping unrecognized:',p)
+          # Explicitly handle the known particle mod pair, whose metadata
+          # could not be read by the generic Fabric ID scanner.
+          old=root/'eg_particle_interactions-v0.8.5-fabric-mc1.21.8.jar'
+          new=root/'eg_particle_interactions-v0.9.1-fabric-mc1.21.11.jar'
+          if old.exists() and new.exists():
+              print('Removing',old,'keeping',new)
+              old.unlink()
           for mid,paths in groups.items():
               if len(paths)<2: continue
               preferred=[p for p in paths if p.name in updated]
+              if len(preferred)!=1:
+                  preferred=[p for p in paths if '1.21.11' in p.name]
               if len(preferred)!=1:
                   raise RuntimeError('Ambiguous duplicate '+mid+': '+str(paths))
               keep=preferred[0]
