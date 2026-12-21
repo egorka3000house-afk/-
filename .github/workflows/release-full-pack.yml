@@ -1,0 +1,22 @@
+name: Release full 1.21.8 pack
+on:
+  push:
+    branches: ['1.21.8']
+    paths: ['.github/workflows/release-full-pack.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Archive entire pack
+        run: |
+          git archive --format=zip --output=../minecraft-1.21.8-full.zip HEAD
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="full-pack-1.21.8-${GITHUB_SHA:0:7}"
+          gh release create "$tag" ../minecraft-1.21.8-full.zip --target "$GITHUB_SHA" --title "Minecraft 1.21.8 — полная сборка" --notes "ZIP-архив всей версии сборки из ветки 1.21.8."
