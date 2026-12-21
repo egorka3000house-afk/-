@@ -71,3 +71,5 @@ jobs:
         run: |
           tag="v1.21.11-pack-${GITHUB_RUN_NUMBER}"
           gh release create "$tag" minecraft-modpack-1.21.11.zip --target "$(git rev-parse HEAD)" --title "Minecraft 1.21.11 — full modpack" --notes "Full tracked repository snapshot for Minecraft 1.21.11, including the modpack files and mods."
+
+# Refresh full release after background asset update
