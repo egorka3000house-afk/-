@@ -1,0 +1,17 @@
+filename = 'fzzy_config-0.7.4-fix1+1.21.6.jar'
+name = 'Fzzy Config'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.7.4-fix1+1.21.6'
+
+[download]
+hash = 'fb72693320d3ead07f35d015fa23d4656ea2ae45cda2988ad95e184c87fa70f6385282256683fc922856f71740de39e4eb0960b47ffcda1db19d715698ae38a9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/hYykXjDp/versions/o2R3AXtr/fzzy_config-0.7.4-fix1%2B1.21.6.jar'
+
+[update.modrinth]
+mod-id = 'hYykXjDp'
+version = 'o2R3AXtr'

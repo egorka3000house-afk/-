@@ -1,0 +1,17 @@
+filename = 'chat_heads-0.14.2-fabric-1.21.6.jar'
+name = 'Chat Heads'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.14.2'
+
+[download]
+hash = '36aff9e6f7b1ec5749b6c10bb1396e5cce904b03656cb5986ce751ba18c9fc6e5df4f10d3c6b61eceb77fffaed929c9732bb18cd2745f53c136a40a3dd892e3a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Wb5oqrBJ/versions/SCR210P7/chat_heads-0.14.2-fabric-1.21.6.jar'
+
+[update.modrinth]
+mod-id = 'Wb5oqrBJ'
+version = 'SCR210P7'

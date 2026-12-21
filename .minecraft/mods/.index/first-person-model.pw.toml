@@ -1,0 +1,17 @@
+filename = 'firstperson-fabric-2.6.1-mc1.21.8.jar'
+name = 'First-person Model'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.6.1'
+
+[download]
+hash = '0116e1514f58af3b94166a0ff29b487adac998800799d397f46c6473657cdf4863bd1cd2e0b19ada02bd3663713dcaeed003472117a0def02a7abb22d2bdd604'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/H5XMjpHi/versions/Pl4nanZb/firstperson-fabric-2.6.1-mc1.21.8.jar'
+
+[update.modrinth]
+mod-id = 'H5XMjpHi'
+version = 'Pl4nanZb'

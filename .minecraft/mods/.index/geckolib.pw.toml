@@ -1,0 +1,17 @@
+filename = 'geckolib-fabric-1.21.8-5.2.2.jar'
+name = 'Geckolib'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '5.2.2'
+
+[download]
+hash = 'd0a94ad32bdee4a2147462085908dde67f9286b4c66981238391f4106a534e0fefb44bdf0fc502499f3107c6ed745054c4eb4b595ccf91e7da215b58adfb6e95'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8BmcQJ2H/versions/k4Azk0wN/geckolib-fabric-1.21.8-5.2.2.jar'
+
+[update.modrinth]
+mod-id = '8BmcQJ2H'
+version = 'k4Azk0wN'

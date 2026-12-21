@@ -1,0 +1,17 @@
+filename = 'fast-chest-1.6+1.21.6.jar'
+name = 'FastChest'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.6+1.21.6'
+
+[download]
+hash = 'f1f979ba1122b692dc46693ae976e62e7c2a3dbadee5ec0059eaaeecd684dea2f7dc6bcb99a4dca5476f79337cf94bea5b802a66e2079a701db2414d43ad5ff4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/WNcgffMw/versions/U3jkvasv/fast-chest-1.6%2B1.21.6.jar'
+
+[update.modrinth]
+mod-id = 'WNcgffMw'
+version = 'U3jkvasv'

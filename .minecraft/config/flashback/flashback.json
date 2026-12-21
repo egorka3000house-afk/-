@@ -1,0 +1,122 @@
+{
+  "configVersion": 2,
+  "recordingControls": {
+    "controlsLocation": "RIGHT",
+    "automaticallyStart": false,
+    "automaticallyFinish": true,
+    "showRecordingToasts": true,
+    "quicksave": false
+  },
+  "recording": {
+    "markDimensionChanges": true,
+    "recordHotbar": false,
+    "localPlayerUpdatesPerSecond": 20,
+    "recordVoiceChat": false,
+    "recordBobbyIntoReplay": false
+  },
+  "exporting": {
+    "defaultExportFilename": "%date%T%time%",
+    "exportRenderDummyFrames": 0
+  },
+  "keyframes": {
+    "defaultInterpolationType": "SMOOTH",
+    "useRealtimeInterpolation": true
+  },
+  "editorMovement": {
+    "flightDirection": "HORIZONTAL",
+    "flightMomentum": 1.0,
+    "flightLockX": false,
+    "flightLockY": false,
+    "flightLockZ": false,
+    "flightLockYaw": false,
+    "flightLockPitch": false
+  },
+  "marker": {
+    "markerOptions1": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    },
+    "markerOptions2": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    },
+    "markerOptions3": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    },
+    "markerOptions4": {
+      "color": "RED",
+      "customRGB": "#FF0000",
+      "savePosition": true,
+      "description": ""
+    }
+  },
+  "advanced": {
+    "disableIncreasedFirstPersonUpdates": false,
+    "disableThirdPersonCancel": false,
+    "synchronizeTicking": false
+  },
+  "internal": {
+    "recentReplays": [
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\newvare.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Пещерко.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Не_тепает.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\test.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Новая_варня_белл.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Cumpot.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\ВаркаБеллНовая.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Абсент.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Гора_дюдю.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Коктейль2.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Коктейль1.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Bell2.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Белл1.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\2026-08-05T18_19_05.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\Белл_варня.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\ЛАГЕРЕБАТЬ.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\ТимаюмЛагер1.zip",
+      "C:\\Users\\Egork\\Desktop\\MultiMC\\instances\\1.21.8\\.minecraft\\flashback\\replays\\2026-02-15T16_25_59.zip"
+    ],
+    "openedWindows": [],
+    "nextUnsupportedModLoaderWarning": 0,
+    "filterUnnecessaryPackets": true,
+    "signedRenderFilter": true,
+    "viewedTipsOfTheDay": 63,
+    "showTipOfTheDay": false,
+    "nextTipOfTheDay": 1787910472944,
+    "replaySorting": "CREATED_DATE",
+    "sortDescending": true,
+    "defaultOverrideFov": 70.0,
+    "enableOverrideFovByDefault": false
+  },
+  "internalExport": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "framerate": [
+      60.0
+    ],
+    "resetRng": false,
+    "ssaa": false,
+    "noGui": true,
+    "container": "MP4",
+    "videoCodec": "H264",
+    "selectedVideoEncoder": [
+      0
+    ],
+    "useMaximumBitrate": false,
+    "recordAudio": false,
+    "transparentBackground": false,
+    "audioCodec": "AAC",
+    "stereoAudio": false,
+    "defaultExportPath": "C:\\Users\\Egork\\Downloads"
+  },
+  "forceDefaultExportSettings": {}
+}

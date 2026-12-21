@@ -1,0 +1,17 @@
+filename = 'ToadLib-1.3.6-1.21.6-1.21.8.jar'
+name = 'ToadLib'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.6-1.21.6-1.21.8-fabric'
+
+[download]
+hash = 'ead11b1ef47fdd21b7214c35b7838d5290896f26bb7cbb181063b9b6b98b99344d47af2e8735cc2fae9767df609a3c278bf7100e742e00e9a09e0850e096efcf'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/CYQ7VYrM/versions/8w370z7x/ToadLib-1.3.6-1.21.6-1.21.8.jar'
+
+[update.modrinth]
+mod-id = 'CYQ7VYrM'
+version = '8w370z7x'

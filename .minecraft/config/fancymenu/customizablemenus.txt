@@ -1,0 +1,86 @@
+type = customizablemenus
+
+net.minecraft.class_442 {
+}
+
+net.minecraft.class_5375 {
+}
+
+net.minecraft.class_500 {
+}
+
+net.minecraft.class_526 {
+}
+
+com.terraformersmc.modmenu.gui.ModsScreen {
+}
+
+net.minecraft.class_429 {
+}
+
+ru.vidtu.ias.screen.AccountScreen {
+}
+
+net.minecraft.class_440 {
+}
+
+me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen {
+}
+
+net.minecraft.class_4394 {
+}
+
+net.minecraft.class_426 {
+}
+
+net.minecraft.class_6777 {
+}
+
+net.minecraft.class_458 {
+}
+
+net.minecraft.class_443 {
+}
+
+net.minecraft.class_404 {
+}
+
+net.minecraft.class_4189 {
+}
+
+net.minecraft.class_8219 {
+}
+
+net.minecraft.class_445 {
+}
+
+net.minecraft.class_407 {
+}
+
+net.minecraft.class_410 {
+}
+
+traben.entity_texture_features.config.screens.ETFConfigScreenMain {
+}
+
+dev.dediamondpro.resourcify.gui.update.UpdateGui {
+}
+
+dev.dediamondpro.resourcify.gui.browsepage.BrowseScreen {
+}
+
+net.minecraft.class_3928 {
+}
+
+net.minecraft.class_424 {
+}
+
+net.minecraft.class_435 {
+}
+
+net.minecraft.class_412 {
+}
+
+net.minecraft.class_434 {
+}
+

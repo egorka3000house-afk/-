@@ -1,0 +1,120 @@
+{
+  "soundcloud:1228631209": {
+    "title": "Вселенная бесконечна?",
+    "artist": "Noize MC",
+    "platform": "soundcloud",
+    "shiftMs": -5400,
+    "lyricsRating": 0,
+    "file": "soundcloud_1228631209.lrc"
+  },
+  "soundcloud:1259371822": {
+    "title": "Ты не считаешь",
+    "artist": "Noize MC",
+    "platform": "soundcloud",
+    "shiftMs": 0,
+    "lyricsRating": 0,
+    "file": "soundcloud_1259371822.lrc"
+  },
+  "yandex:62706604": {
+    "title": "Breathe Deeper",
+    "artist": "Tame Impala",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 0,
+    "file": "yandex_62706604.lrc"
+  },
+  "yandex:24488819": {
+    "title": "New Person, Same Old Mistakes",
+    "artist": "Tame Impala",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 0,
+    "file": "yandex_24488819.lrc"
+  },
+  "yandex:62706603": {
+    "title": "Borderline",
+    "artist": "Tame Impala",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 0,
+    "file": "yandex_62706603.lrc"
+  },
+  "yandex:22849712": {
+    "title": "Let It Happen",
+    "artist": "Tame Impala",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 0,
+    "file": "yandex_22849712.lrc"
+  },
+  "yandex:27081201": {
+    "title": "Токсины",
+    "artist": "Uma2rman",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 1
+  },
+  "yandex:159107022": {
+    "title": "бездомный король",
+    "artist": "nyan.mp3",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 1
+  },
+  "yandex:158348099": {
+    "title": "если я буду в средневековье у меня будет огромный меч",
+    "artist": "nyan.mp3",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 1
+  },
+  "yandex:124976669": {
+    "title": "Хватит",
+    "artist": "МПТРИ",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": -1
+  },
+  "yandex:143238654": {
+    "title": "Соловьи",
+    "artist": "Рваные Раны, Nagart, Конвисер, МПТРИ",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": -1
+  },
+  "yandex:114124469": {
+    "title": "Брошки",
+    "artist": "МПТРИ",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 1
+  },
+  "yandex:114278419": {
+    "title": "Рив Гош",
+    "artist": "МПТРИ",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 1
+  },
+  "yandex:116264794": {
+    "title": "Не плачь",
+    "artist": "МПТРИ",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 1
+  },
+  "yandex:114124474": {
+    "title": "Электростул",
+    "artist": "МПТРИ",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": 1
+  },
+  "yandex:41571385": {
+    "title": "Ай-яй-яй",
+    "artist": "Руки Вверх!",
+    "platform": "yandex",
+    "shiftMs": 0,
+    "lyricsRating": -1
+  }
+}

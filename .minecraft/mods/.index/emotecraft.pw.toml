@@ -1,0 +1,17 @@
+filename = 'emotecraft-fabric-for-MC1.21.7-3.0.0-b.build.139.jar'
+name = 'Emotecraft'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '3.0.0-b.build.139+1.21.7-fabric'
+
+[download]
+hash = 'd8ab751552fa50ba5d7339157eeb1bf514bcfa5cbd6a152a194a7c421bee6fb9b2d8ebe82513e5548655f14c7f65e2f5e1390672a905dc4b6b3ff1b29e7a154c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/pZ2wrerK/versions/6ftsR5Uf/emotecraft-fabric-for-MC1.21.7-3.0.0-b.build.139.jar'
+
+[update.modrinth]
+mod-id = 'pZ2wrerK'
+version = '6ftsR5Uf'

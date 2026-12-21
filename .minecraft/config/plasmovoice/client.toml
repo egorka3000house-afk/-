@@ -1,0 +1,123 @@
+debug = false
+disable_crowdin = false
+check_for_updates = true
+
+[[key_bindings]]
+name = "key.plasmovoice.general.mute_microphone"
+any_context = false
+category = "key.plasmovoice.general"
+
+[[key_bindings.keys]]
+code = 326
+type = "KEYSYM"
+
+[[key_bindings]]
+name = "key.plasmovoice.general.disable_voice"
+any_context = false
+category = "key.plasmovoice.general"
+
+[[key_bindings.keys]]
+code = 330
+type = "KEYSYM"
+
+[[key_bindings]]
+name = "key.plasmovoice.general.action"
+any_context = false
+category = "key.plasmovoice.general"
+
+[[key_bindings.keys]]
+code = 86
+type = "KEYSYM"
+
+[voice]
+disabled = false
+microphone_disabled = false
+activation_threshold = -30.0
+input_device = "OpenAL Soft on Микрофон (fifine Headset)"
+output_device = ""
+disable_input_device = false
+use_javax_input = false
+microphone_volume = 1.0
+noise_suppression = false
+volume = 1.0
+compressor_limiter = true
+sound_occlusion = false
+directional_sources = false
+hrtf = false
+stereo_capture = false
+
+[voice.volumes.discs]
+volume = 0.5
+[voice.volumes.proximity]
+volume = 1.0
+[voice.volumes.source_233ed664-c5c1-3eb1-824c-c42c207bb20a]
+volume = 2.0
+[voice.volumes.source_3e31927c-5cf0-3561-95ae-457f5f7eaeeb]
+volume = 2.0
+[voice.volumes.source_4ba0ff70-db36-31fb-8716-7d30680b6ba8]
+volume = 2.0
+[voice.volumes.source_4dc7227b-c364-3937-b61d-a2645485eb24]
+volume = 2.0
+[voice.volumes.source_5366b60a-6b44-31cc-8c04-450965cf7d28]
+volume = 2.0
+[voice.volumes.source_7185a336-03a8-3a16-8a1c-4eda338a76a8]
+volume = 2.0
+[voice.volumes.source_797890ce-c890-3a3f-90a3-b00e6d0e12ea]
+volume = 2.0
+[voice.volumes.source_84b954c6-d121-369c-acef-06de50cbb306]
+volume = 2.0
+[voice.volumes.source_8757bf69-e2e3-3013-9bb7-87e583d54548]
+volume = 2.0
+[voice.volumes.source_915ce895-8c84-3d8a-a304-f88d256fdb34]
+volume = 0.0
+[voice.volumes.source_a43448b5-0f3f-3960-80e8-cceb475a0a20]
+volume = 2.0
+[voice.volumes.source_a54c7a1f-48e9-3e1a-bc51-7c4e23013db8]
+volume = 2.0
+[voice.volumes.source_aaa07e36-ca90-39ca-b51d-2cabbaa03f7d]
+volume = 2.0
+[voice.volumes.source_adf08df5-db78-3f29-925a-2bb900d07972]
+volume = 2.0
+[voice.volumes.source_af2a846b-0cfe-325c-9310-8344be42b80e]
+volume = 2.0
+[voice.volumes.source_b33c0697-234b-3338-ada4-2915c257c89a]
+volume = 2.0
+[voice.volumes.source_b48f98d0-bfa2-3606-8764-b73903ae088b]
+volume = 2.0
+[voice.volumes.source_c5e53d3b-1693-3f68-a378-161b736eaa46]
+volume = 2.0
+[voice.volumes.source_d1993181-4518-3004-9c0f-66dbc0096f88]
+volume = 2.0
+[voice.volumes.source_d99dd43a-fcce-3638-a9e0-7f58be971a5f]
+volume = 2.0
+[voice.volumes.source_f8108ef4-268c-3de2-8e8c-6afdefb1e093]
+volume = 2.0
+
+[advanced]
+visualize_voice_distance = true
+visualize_voice_distance_on_join = false
+compressor_threshold = -10
+limiter_threshold = -6
+directional_sources_angle = 145
+stereo_sources_to_mono = false
+panning = false
+source_types_overlap = "MUTE_PROXIMITY"
+camera_sound_listener = true
+exponential_volume_slider = true
+exponential_distance_gain = true
+jitter_packet_delay = 3
+al_playback_buffers = 5
+adaptive_jitter_buffer = false
+
+[overlay]
+show_activation_icon = true
+activation_icon_position = "TOP_CENTER"
+show_source_icons = 0
+show_static_source_icons = true
+overlay_enabled = true
+overlay_position = "TOP_LEFT"
+overlay_style = "NAME_SKIN"
+
+[overlay.source_states]
+discs = "OFF"
+proximity = "OFF"

@@ -1,0 +1,17 @@
+filename = 'DBTools-1.3.4_AX5.2.1_MC1.21.5-1.21.8.jar'
+name = 'DBTools for Axiom'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.5', '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.4_AX5.2.1_MC1.21.5-1.21.8'
+
+[download]
+hash = '4953b26d6ed393f44e1e5cd71791f6ad2a937d773fb002516877b0f755e276fce8c43060eea924f0770cf343226c241b1fea97cccdf197a539af8dc5c8fedbcc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6SWRzDjk/versions/lG2NCiH1/DBTools-1.3.4_AX5.2.1_MC1.21.5-1.21.8.jar'
+
+[update.modrinth]
+mod-id = '6SWRzDjk'
+version = 'lG2NCiH1'

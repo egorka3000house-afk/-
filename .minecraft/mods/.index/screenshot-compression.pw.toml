@@ -1,0 +1,17 @@
+filename = 'screenshotcompression-1.21.8-1.1.jar'
+name = 'Screenshot Compression'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.8-1.1-fabric+forge+neo'
+
+[download]
+hash = '4c30122c0fe0ce2ecc51a8561f3d04031c287c2315ab0a64b7db2dcf7a7da3096f03981be8d4d5e2be84eda64ffd95ec32ccc8d83ec7d3a9b56c9096eefa4b0b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cfrxss4E/versions/5vmmWzQN/screenshotcompression-1.21.8-1.1.jar'
+
+[update.modrinth]
+mod-id = 'cfrxss4E'
+version = '5vmmWzQN'

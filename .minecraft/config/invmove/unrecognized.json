@@ -1,0 +1,32 @@
+{
+  "allowMovement": {
+    "net.minecraft.class_433": true,
+    "com.terraformersmc.modmenu.gui.ModsScreen": true,
+    "dev.tr7zw.trender.gui.client.AbstractConfigScreen$1": true,
+    "net.minecraft.class_429": true,
+    "pj.inventorybinds.ru.gui.screen.PJScreen": true,
+    "me.shedaniel.rei.impl.client.gui.config.REIConfigScreen": true,
+    "me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen": true,
+    "fi.dy.masa.litematica.gui.GuiConfigs": true,
+    "xaero.map.gui.GuiMap": true,
+    "fi.dy.masa.malilib.gui.GuiKeybindSettings": true,
+    "fi.dy.masa.litematica.gui.GuiMainMenu": true,
+    "fi.dy.masa.litematica.gui.GuiAreaSelectionEditorSimple": true,
+    "fi.dy.masa.litematica.gui.GuiSchematicSave": true,
+    "fi.dy.masa.litematica.gui.GuiSchematicLoadedList": true,
+    "fi.dy.masa.litematica.gui.GuiSchematicLoad": true,
+    "fi.dy.masa.litematica.gui.GuiSchematicPlacementsList": true,
+    "fi.dy.masa.litematica.gui.GuiPlacementConfiguration": true,
+    "fi.dy.masa.litematica.gui.GuiMaterialList": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "fi.dy.masa.litematica.gui.GuiSchematicManager": true,
+    "fi.dy.masa.litematica.gui.GuiTaskManager": true,
+    "net.minecraft.class_443": true,
+    "me.shedaniel.clothconfig2.gui.ClothConfigScreen": true,
+    "net.minecraft.class_8898": true
+  },
+  "hideBackground": {
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "net.minecraft.class_8898": true
+  }
+}

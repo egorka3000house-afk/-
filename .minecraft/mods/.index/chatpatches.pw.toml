@@ -1,0 +1,17 @@
+filename = 'chatpatches-8.0-alpha.7+1.21.8-fabric.jar'
+name = 'Chat Patches'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '8.0-alpha.7+1.21.8-fabric'
+
+[download]
+hash = '833b2922d8c48d4c683deeca229327e982521041b9d58db8e508d0640aa01924517eb6f18e878b52c3e86b4a61038a53657dfdaf1a35430ca34417f42882a92e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MOqt4Z5n/versions/2kh67Tem/chatpatches-8.0-alpha.7%2B1.21.8-fabric.jar'
+
+[update.modrinth]
+mod-id = 'MOqt4Z5n'
+version = '2kh67Tem'

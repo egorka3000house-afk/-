@@ -1,0 +1,17 @@
+filename = 'notenoughanimations-fabric-1.11.1-mc1.21.8.jar'
+name = 'Not Enough Animations'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.11.1'
+
+[download]
+hash = '40ab89c2b067308d1b05e9245e02ec50379f82676a4606ec8713c618d113fcc8750ddca1eb9bbccbd3e1da98e7f69f183da367b745ee74d04549bb53181a9c0d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MPCX6s5C/versions/hICHYB0g/notenoughanimations-fabric-1.11.1-mc1.21.8.jar'
+
+[update.modrinth]
+mod-id = 'MPCX6s5C'
+version = 'hICHYB0g'
