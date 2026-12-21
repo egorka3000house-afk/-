@@ -1,0 +1,65 @@
+name: Deduplicate mods and release 1.21.11
+on:
+  push:
+    branches: ['1.21.11']
+    paths: ['.github/workflows/release-12111.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '1.21.11'
+      - name: Deduplicate mods by Fabric mod ID
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, zipfile, collections
+          root=pathlib.Path('.minecraft/mods')
+          report=pathlib.Path('migration-1.21.11.txt')
+          updated=set()
+          if report.exists():
+              for line in report.read_text().splitlines():
+                  if line.startswith('UPDATED ') and ' -> ' in line:
+                      updated.add(line.split(' -> ',1)[1])
+          groups=collections.defaultdict(list)
+          for p in sorted(root.glob('*.jar')):
+              try:
+                  with zipfile.ZipFile(p) as z:
+                      meta=json.loads(z.read('fabric.mod.json'))
+                  mid=meta.get('id')
+                  if isinstance(mid,str): groups[mid].append(p)
+              except (KeyError,ValueError,zipfile.BadZipFile):
+                  print('Skipping unrecognized:',p)
+          for mid,paths in groups.items():
+              if len(paths)<2: continue
+              preferred=[p for p in paths if p.name in updated]
+              if len(preferred)!=1:
+                  raise RuntimeError('Ambiguous duplicate '+mid+': '+str(paths))
+              keep=preferred[0]
+              for p in paths:
+                  if p!=keep:
+                      print('Removing',p,'keeping',keep)
+                      p.unlink()
+          PY
+      - name: Commit cleanup
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A .minecraft/mods
+          if ! git diff --cached --quiet; then
+            git commit -m 'Remove duplicate Fabric mods'
+            git push origin HEAD:1.21.11
+          fi
+      - name: Package mods
+        run: |
+          test -d .minecraft/mods
+          zip -r minecraft-mods-1.21.11.zip .minecraft/mods
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="v1.21.11-mods-${GITHUB_RUN_NUMBER}"
+          gh release create "$tag" minecraft-mods-1.21.11.zip --target "$(git rev-parse HEAD)" --title "Minecraft 1.21.11 — mods" --notes "Fabric mods for Minecraft 1.21.11, including pvp-mode. Duplicate Fabric mod IDs removed where the updated version was identifiable."
