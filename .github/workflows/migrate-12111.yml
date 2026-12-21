@@ -19,7 +19,7 @@ jobs:
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.14'
+          gradle-version: '9.2.1'
       - name: Identify and update Modrinth mods
         run: |
           python3 - <<'PY'
@@ -72,7 +72,7 @@ jobs:
           s=re.sub(r'1\.21\.11\+build\.\d+',builds[-1],s)
           s=re.sub(r"(?<=net\.fabricmc\.fabric-api:fabric-api:)[^']+",latest('fabric-api'),s)
           s=re.sub(r"modmenu:[^']+",'modmenu:'+latest('modmenu'),s)
-          s=s.replace('1.11.8','1.13.6')
+          s=s.replace("'1.11-SNAPSHOT'", "'1.13.6'").replace("'1.11.8'", "'1.13.6'")
           p.write_text(s)
           p=pathlib.Path('pvp-mode/gradle.properties')
           if p.exists():
