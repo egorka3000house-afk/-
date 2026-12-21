@@ -1,0 +1,3 @@
+# PvP Mode (Fabric 1.21.8)
+Build with Java 21 and Gradle 8.14: `gradle build` from this directory. Copy build/libs/pvp-mode-1.0.0.jar into .minecraft/mods (not the sources jar). Requires Fabric API and Mod Menu for settings.
+Open Mod Menu → PvP Mode → settings. Toggle PvP/PvE. PvP sets vanilla particles to Minimal and attempts to disable First Person Model through its optional API. PvE restores the previous settings. State is persisted in config/pvp-mode.properties. If the optional API is unavailable, the screen reports it; use the mod's own toggle. Other mods, shaders and HUD are not changed. Not tested in game; check the build and behavior before use.

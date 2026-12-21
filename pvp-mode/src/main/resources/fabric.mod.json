@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1, "id": "pvp_mode", "version": "1.0.0",
+  "name": "PvP Mode", "description": "Toggle visual settings for PvP and PvE",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["house.egorka.pvpmode.PvpMode"],
+    "modmenu": ["house.egorka.pvpmode.Menu"]
+  },
+  "depends": {"fabricloader": ">=0.17.2", "minecraft": "1.21.8", "java": ">=21", "fabric-api": "*"},
+  "suggests": {"modmenu": "*", "firstperson": "*"}
+}
