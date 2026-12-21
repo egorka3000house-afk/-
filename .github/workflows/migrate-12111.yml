@@ -60,23 +60,25 @@ jobs:
           import json,urllib.request,pathlib,re,urllib.parse
           def get(url):
               with urllib.request.urlopen(url) as r: return r.read()
-          def api(p): return json.loads(get('https://api.modrinth.com/v2/'+p))
           def latest(project):
               q=urllib.parse.urlencode({'game_versions':json.dumps(['1.21.11']),'loaders':json.dumps(['fabric'])})
-              return next(v['version_number'] for v in api('project/'+project+'/version?'+q) if v['version_type']=='release')
+              versions=json.loads(get('https://api.modrinth.com/v2/project/'+project+'/version?'+q))
+              return next(v['version_number'] for v in versions if v['version_type']=='release')
           yarn=get('https://maven.fabricmc.net/net/fabricmc/yarn/maven-metadata.xml').decode()
           builds=re.findall(r'<version>(1\.21\.11\+build\.\d+)</version>',yarn)
           if not builds: raise RuntimeError('No Yarn mappings')
+          p=pathlib.Path('pvp-mode/build.gradle')
+          s=p.read_text().replace('1.21.8','1.21.11')
+          s=re.sub(r'1\.21\.11\+build\.\d+',builds[-1],s)
+          s=re.sub(r"(?<=net\.fabricmc\.fabric-api:fabric-api:)[^']+",latest('fabric-api'),s)
+          s=re.sub(r"modmenu:[^']+",'modmenu:'+latest('modmenu'),s)
+          s=s.replace('1.11.8','1.13.6')
+          p.write_text(s)
           p=pathlib.Path('pvp-mode/gradle.properties')
           if p.exists():
               t=p.read_text()
-              t=re.sub(r'(?m)^loom_version\s*=.*
-          s=p.read_text().replace('1.21.8','1.21.11')
-          s=re.sub(r"(id\s*\(?['\"]fabric-loom['\"]\)?\s+version\s+['\"])1\.11\.8",r'\g<1>1.13.6',s)
-          s=re.sub(r'1\.21\.11\+build\.\d+',builds[-1],s)
-          s=re.sub(r"(?<=net\\.fabricmc\\.fabric-api:fabric-api:)[^']+",latest('fabric-api'),s)
-          s=re.sub(r"modmenu:[^']+",'modmenu:'+latest('modmenu'),s)
-          p.write_text(s)
+              t=re.sub(r'(?m)^loom_version\s*=.*$', 'loom_version=1.13.6', t)
+              p.write_text(t)
           p=pathlib.Path('pvp-mode/src/main/resources/fabric.mod.json')
           if p.exists(): p.write_text(p.read_text().replace('1.21.8','1.21.11'))
           PY
