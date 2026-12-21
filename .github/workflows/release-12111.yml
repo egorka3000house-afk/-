@@ -61,14 +61,13 @@ jobs:
             git commit -m 'Remove duplicate Fabric mods'
             git push origin HEAD:1.21.11
           fi
-      - name: Package mods
+      - name: Package entire modpack
         run: |
-          test -d .minecraft/mods
-          zip -r minecraft-mods-1.21.11.zip .minecraft/mods
+          git archive --format=zip --prefix=minecraft-modpack-1.21.11/ -o minecraft-modpack-1.21.11.zip HEAD
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          tag="v1.21.11-mods-${GITHUB_RUN_NUMBER}"
-          gh release create "$tag" minecraft-mods-1.21.11.zip --target "$(git rev-parse HEAD)" --title "Minecraft 1.21.11 — mods" --notes "Fabric mods for Minecraft 1.21.11, including pvp-mode. Duplicate Fabric mod IDs removed where the updated version was identifiable."
+          tag="v1.21.11-pack-${GITHUB_RUN_NUMBER}"
+          gh release create "$tag" minecraft-modpack-1.21.11.zip --target "$(git rev-parse HEAD)" --title "Minecraft 1.21.11 — full modpack" --notes "Full tracked repository snapshot for Minecraft 1.21.11, including the modpack files and mods."
