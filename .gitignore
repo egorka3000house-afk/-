@@ -1,0 +1,9 @@
+.minecraft/.fabric/
+.minecraft/essential/screenshot-cache/
+.minecraft/essential/screenshot-metadata/
+.minecraft/essential/screenshot-checksum-caches.json
+.minecraft/essential/cosmetic-cache/
+.minecraft/backups/
+.minecraft/debug/
+.minecraft/crash-reports/
+.minecraft/hs_err_pid*.log
