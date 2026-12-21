@@ -1,0 +1,23 @@
+name: Release full modpack 1.21.8
+on:
+  push:
+    branches: ['1.21.8']
+    paths: ['.github/workflows/release-1218.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '1.21.8'
+      - name: Package entire modpack
+        run: git archive --format=zip --prefix=minecraft-modpack-1.21.8/ -o minecraft-modpack-1.21.8.zip HEAD
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="v1.21.8-pack-${GITHUB_RUN_NUMBER}"
+          gh release create "$tag" minecraft-modpack-1.21.8.zip --target "$(git rev-parse HEAD)" --title "Minecraft 1.21.8 — full modpack" --notes "Full tracked repository snapshot for Minecraft 1.21.8, including updated menu backgrounds."
