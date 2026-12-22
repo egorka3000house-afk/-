@@ -12,6 +12,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: '1.21.11'
+      - name: Remove Overtone
+        run: |
+          python3 - <<'PY'
+          import pathlib, zipfile, json
+          for p in pathlib.Path('.minecraft/mods').glob('*.jar'):
+              try:
+                  with zipfile.ZipFile(p) as z:
+                      mid=json.loads(z.read('fabric.mod.json')).get('id','')
+                  if mid.lower() == 'overtone' or p.name.lower().startswith('overtone'):
+                      print('Removing', p)
+                      p.unlink()
+              except (KeyError, ValueError, zipfile.BadZipFile):
+                  if p.name.lower().startswith('overtone'):
+                      print('Removing', p)
+                      p.unlink()
+          PY
       - name: Deduplicate mods by Fabric mod ID
         run: |
           python3 - <<'PY'
