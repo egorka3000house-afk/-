@@ -28,6 +28,32 @@ jobs:
                       print('Removing', p)
                       p.unlink()
           PY
+      - name: Install TimelessLib for Fabric 1.21.11
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, pathlib, hashlib, zipfile, io
+          from urllib.parse import urlencode
+          url='https://api.modrinth.com/v2/project/timelesslib/version?'+urlencode({'game_versions':json.dumps(['1.21.11']),'loaders':json.dumps(['fabric'])})
+          def get(url):
+              return urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'modpack-maintenance/1.0'})).read()
+          versions=json.loads(get(url))
+          versions.sort(key=lambda v:(v['version_type']=='release',v['date_published']),reverse=True)
+          if not versions: raise RuntimeError('No compatible TimelessLib version')
+          files=versions[0]['files']
+          file=next((x for x in files if x['primary']),files[0])
+          data=get(file['url'])
+          if hashlib.sha512(data).hexdigest()!=file['hashes']['sha512']: raise RuntimeError('Hash mismatch')
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              if json.loads(z.read('fabric.mod.json'))['id']!='timelesslib': raise RuntimeError('Unexpected mod ID')
+          root=pathlib.Path('.minecraft/mods')
+          for p in root.glob('*.jar'):
+              try:
+                  with zipfile.ZipFile(p) as z:
+                      if json.loads(z.read('fabric.mod.json')).get('id')=='timelesslib': p.unlink()
+              except (KeyError,ValueError,zipfile.BadZipFile): pass
+          (root/file['filename']).write_bytes(data)
+          print('Installed',file['filename'])
+          PY
       - name: Deduplicate mods by Fabric mod ID
         run: |
           python3 - <<'PY'
