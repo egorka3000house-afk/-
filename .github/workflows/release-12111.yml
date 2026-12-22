@@ -54,6 +54,22 @@ jobs:
           (root/file['filename']).write_bytes(data)
           print('Installed',file['filename'])
           PY
+      - name: Remove incompatible mods
+        run: |
+          python3 - <<'PY'
+          import pathlib, zipfile, json
+          for p in pathlib.Path('.minecraft/mods').glob('*.jar*'):
+              remove = p.name.lower().startswith(('draggable_lists', 'mr_toad_palladium'))
+              try:
+                  with zipfile.ZipFile(p) as z:
+                      mid = json.loads(z.read('fabric.mod.json')).get('id', '')
+                      remove = remove or mid in ('mr_toad_palladium', 'draggable_lists')
+              except (KeyError, ValueError, zipfile.BadZipFile):
+                  pass
+              if remove:
+                  print('Removing', p)
+                  p.unlink()
+          PY
       - name: Deduplicate mods by Fabric mod ID
         run: |
           python3 - <<'PY'
