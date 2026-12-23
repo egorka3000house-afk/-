@@ -22,6 +22,7 @@ B:game_intro_fade_out = 'true';
 
 
 ##[window]
+# Branding updated: Baltasi | DesireWorld
 
 B:show_custom_window_icon = 'true';
 S:custom_window_icon_macos = '/config/fancymenu/assets/mid32.icns';
