@@ -2,7 +2,11 @@ name: DW combined release (1.21.8 + 1.21.11)
 on:
   push:
     branches: ['1.21.11']
-    paths: ['.github/workflows/release-dw-combined.yml']
+    paths:
+      - '.github/workflows/release-dw-combined.yml'
+      - 'instance.cfg'
+      - 'BaltasiLogo.png'
+      - '.minecraft/config/fancymenu/options.txt'
   workflow_dispatch:
 permissions:
   contents: write
