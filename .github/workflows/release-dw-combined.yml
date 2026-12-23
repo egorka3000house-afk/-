@@ -1,0 +1,34 @@
+name: DW combined release (1.21.8 + 1.21.11)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout 1.21.8
+        uses: actions/checkout@v4
+        with:
+          ref: '1.21.8'
+          path: pack-1.21.8
+      - name: Checkout 1.21.11
+        uses: actions/checkout@v4
+        with:
+          ref: '1.21.11'
+          path: pack-1.21.11
+      - name: Package both MultiMC instances
+        run: |
+          cd pack-1.21.8
+          git archive --format=zip --prefix=DW-1.21.8/ -o ../DW-1.21.8-MultiMC.zip HEAD
+          cd ../pack-1.21.11
+          git archive --format=zip --prefix=DW-1.21.11/ -o ../DW-1.21.11-MultiMC.zip HEAD
+      - name: Publish one combined GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="DW-combined-${GITHUB_RUN_NUMBER}"
+          gh release create "$tag" DW-1.21.8-MultiMC.zip DW-1.21.11-MultiMC.zip \
+            --title "DW Modpack — Minecraft 1.21.8 + 1.21.11" \
+            --notes "Один релиз DW с двумя отдельными архивами MultiMC. Импортируйте архив версии, соответствующей нужной версии Minecraft. 1.21.8: ${{ github.server_url }}/${{ github.repository }}/tree/1.21.8 ; 1.21.11: ${{ github.server_url }}/${{ github.repository }}/tree/1.21.11."
