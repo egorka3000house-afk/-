@@ -43,7 +43,7 @@ touchscreen:false
 bobView:false
 toggleCrouch:false
 toggleSprint:false
-darkMojangStudiosBackground:true
+darkMojangStudiosBackground:false
 hideLightningFlashes:false
 hideSplashTexts:false
 mouseSensitivity:0.5
