@@ -8,6 +8,7 @@ on:
       - 'BaltasiLogo.png'
       - '.minecraft/config/fancymenu/options.txt'
       - '.minecraft/options.txt'
+      - '.minecraft/config/commandkeys.json'
       - '.minecraft/config/musicplayer-session.json'
       - '.minecraft/config/musicplayer-player.json'
       - '.minecraft/config/musicplayer.json'
