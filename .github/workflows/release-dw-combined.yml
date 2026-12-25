@@ -8,6 +8,9 @@ on:
       - 'BaltasiLogo.png'
       - '.minecraft/config/fancymenu/options.txt'
       - '.minecraft/options.txt'
+      - '.minecraft/config/musicplayer-session.json'
+      - '.minecraft/config/musicplayer-player.json'
+      - '.minecraft/config/musicplayer.json'
   workflow_dispatch:
 permissions:
   contents: write
